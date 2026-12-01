@@ -26,3 +26,4 @@ pm-course-khata-hub/
 ├── README.md
 └── project-brief.md
 ```
+**Jira Roadmap:** https://nubip-team-blobj11r.atlassian.net/jira/software/projects/KH/boards/1/timeline
